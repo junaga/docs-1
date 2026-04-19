@@ -3,18 +3,18 @@
   "version": "0.0.0",
   "private": true,
   "hexo": {
-    "version": "3.2.2"
+    "version": "3.9.0"
   },
   "dependencies": {
     "@screeps/common": "^2.15.2",
     "cheerio": "^0.20.0",
     "concat-files": "^0.1.1",
-    "hexo": "^3.2.2",
+    "hexo": "^3.9.0",
     "hexo-deployer-git": "^0.1.0",
     "hexo-generator-archive": "^0.1.4",
     "hexo-generator-feed": "^1.1.0",
     "hexo-generator-sitemap": "^1.1.2",
-    "hexo-optimize": "^2.4.6",
+    "hexo-optimize": "^2.5.1",
     "hexo-renderer-jade": "^0.3.0",
     "hexo-renderer-marked": "screeps/hexo-renderer-marked",
     "hexo-renderer-sass": "^0.5.0",
@@ -37,6 +37,9 @@
     "gulp-uglify": "^1.5.3",
     "gulp-unique-files": "^0.1.2",
     "gulp-useref": "^2.1.0"
+  },
+  "overrides": {
+    "hexo-front-matter": "^1.0.0"
   },
   "scripts": {
     "clean": "hexo clean",
